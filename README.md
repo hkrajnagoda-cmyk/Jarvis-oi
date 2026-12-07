@@ -14,6 +14,3 @@
 2. Assistant: SpeechRecognizer + TTS + LLM + ActionExecutor, BiometricPrompt, encrypted storage
 3. App drawer (PackageManager), smart folders, hide/lock apps
 4. Widgets (weather, music player), themes, foldable layouts
-AndroidManifest.xml ko app/src/main/AndroidManifest.xml bana do.
-strings.xml ko app/src/main/res/values/strings.xml bana do.
-themes.xml ko app/src/main/res/values/themes.xml bana do.
